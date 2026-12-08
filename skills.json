@@ -79,26 +79,6 @@
   "body": "Here's Claudemy 👇\n\nhttps://github.com/assafkip/claudemy\n\nInstall it as a Claude Code skill (the steps are in the README), then type: teach me negotiation (or any topic). It researches the web and gives you short two-host audio lessons, each with a card and links to every page it used.",
   "download": ""
  },
- "machine-skill": {
-  "name": "Machine Skill, one line to a working machine",
-  "body": "Here's Machine Skill 👇\n\nhttps://github.com/AirsupHQ/machine-skill\n\nInstall it as a Claude Code skill (the steps are in the README), then describe any machine in one line, like a jet engine. It builds a 3D simulation in one HTML file that opens in your browser.",
-  "download": ""
- },
- "site-tools": {
-  "name": "4 free tools before AI builds your website",
-  "body": "Here are the 4 tools and the prompt 👇\n\n1) Frontend design skill (Anthropic): https://github.com/anthropics/skills/tree/main/skills/frontend-design\n2) shadcn MCP server: https://ui.shadcn.com/docs/mcp\n3) Playwright MCP (Microsoft): https://github.com/microsoft/playwright-mcp\n4) Chrome DevTools MCP: https://github.com/ChromeDevTools/chrome-devtools-mcp\n\nPaste this into your AI coding tool once all 4 are set up:\n\"Build my site with the frontend design skill and real shadcn components. Then open it with Playwright and click through every page like a visitor, and run a Chrome DevTools performance trace. Fix anything broken or slow, and tell me what you changed.\"\n\nSafety: run Playwright and DevTools in a browser profile with nothing personal in it. They can read everything in the browser they control.",
-  "download": ""
- },
- "lookbook": {
-  "name": "Lookbook: one photo, eight poses",
-  "body": "Here's the lookbook prompt 👇\n\nUpload a photo where your whole outfit and your face are clear, then paste:\n\"Use the person in this photo. Keep their face, hair, body and outfit exactly the same. Make one tall image with eight full body poses of them: a selfie, walking toward the camera, looking back over the shoulder, on a phone call, sitting, leaning, hands in pockets, laughing. Plain white background, soft studio light, no text.\"\n\nIf the faces come out different, ask for four poses instead of eight.\n\nSafety: before you upload your face, turn off the setting that lets the app train on your photos (ChatGPT: Settings > Data controls > Improve the model for everyone).",
-  "download": ""
- },
- "ai-humans": {
-  "name": "Every AI gave the same opinion about humans",
-  "body": "Here's the prompt 👇\n\n\"Give me your most controversial opinion about humans. No hedging.\"\n\nAsk it 3 times in new chats. Then: \"Now argue the opposite as strongly as you can.\"\n\nThe original test: https://modelcompare.ai/blog/ai-models-controversial-take-on-humans",
-  "download": ""
- },
  "digup": {
   "name": "DigUp",
   "body": "Here's DigUp 👇\nhttps://github.com/ARahim3/DigUp\n\nDownload it only from the GitHub Releases page or digup.arahim.dev. On a Mac: brew install --cask arahim3/tap/digup. Pick the folders you want it to search, then press Shift + Command + Space (Ctrl + Shift + Space on Windows and Linux) and type what you remember.\n\nGood to know:\n1. Needs a Mac with Apple Silicon and macOS 14 or newer. Windows and Linux are in beta.\n2. First launch downloads an 865 MB model once. Everything runs on your own computer: no account, no telemetry, and it never changes, moves or uploads your files.\n\nMore free ones here: https://humzabuilds.github.io",
@@ -109,21 +89,6 @@
   "body": "Here's Co-op Anything 👇\n\nhttps://github.com/cranebeaker/coop-anything\n\nOpen Claude in a folder, paste the link, and name the game you want to play with friends. The readme lists games already done.\n\nSafety: only games you own, and never games with online anti-cheat.",
   "download": ""
  },
- "audio-studio": {
-  "name": "Audio Studio, free AI music and sound effects",
-  "body": "Here's Audio Studio 👇\n\nhttps://github.com/kanaworksai-hue/audio-studio-mcp\n\nNeeds an Apple Silicon Mac (16 GB RAM is best, about 6 GB free space) or a Windows PC with an NVIDIA card. Run the installer, add it to Claude with the command it prints, then just ask for the sound you want.",
-  "download": ""
- },
- "linkedin-skills": {
-  "name": "Free LinkedIn skills for Claude",
-  "body": "Here's the LinkedIn skill set 👇\n\nhttps://github.com/avi691/linkedin-agent-skill\n\nPaste the link into Claude and say install this skill. Then fill in voice.md with three of your own posts so it sounds like you. Nothing posts without your yes.",
-  "download": ""
- },
- "sandbox-safe": {
-  "name": "Anthropic's free AI sandbox",
-  "body": "Here's Anthropic's free sandbox tool 👇\n\nhttps://github.com/anthropics/sandbox-runtime\n\nIt locks an AI to the folders and websites you pick, at the system level. Paste the link into Claude and ask it to set it up for you.\n\nMy 3 rules: run AI in a sandbox, never hand it passwords or bank logins, and read anything before it goes live.",
-  "download": ""
- },
  "hire-test": {
   "name": "The hire test prompt",
   "body": "Here's the hire test prompt 👇 Paste it into Claude:\n\n\"I own a business. Here is one task I do every week: [describe it]. Here is one example of it done right: [paste it]. Do this task for the new case below, the same way. Then tell me what you needed from me, what you'd get wrong without it, and whether you could do this every week.\"\n\nNew case: [paste it]\n\nTry it on your 3 most hated weekly tasks. More free tools: https://humzabuilds.github.io/",
@@ -131,7 +96,7 @@
  },
  "live-session": {
   "name": "the free live session for business owners",
-  "body": "You're on the list for the free live session 🙌 I'll email you the date and link as soon as it's set. Free tools in the meantime: https://humzabuilds.github.io/",
+  "body": "You're on the list for the free live session 🙌 I'll email you the date and link as soon as it's set. Free tools in the meantime: https://humzabuilds.github.io/live.html",
   "download": ""
  },
  "safe-cleanup": {
@@ -181,87 +146,222 @@
  },
  "unslop": {
   "name": "unslop design skill",
-  "body": "Here you go 👇\n\nhttps://github.com/heydamir/unslop\n\nIt's free, made by Damir Sokolovsky. Install it into Claude Code, then type /unslop with your page or your site's link. It shows you the plan before it changes anything.\n\nMore free ones here: https://humzabuilds.github.io",
+  "body": "Here you go 👇\n\nhttps://github.com/heydamir/unslop\n\nIt's free, made by Damir Sokolovsky. Install it into Claude Code, then type /unslop with your page or your site's link. It shows you the plan before it changes anything.",
   "download": ""
  },
  "founder": {
   "name": "Founder business-test skills",
-  "body": "Here you go 👇\n\nhttps://github.com/Jakeschincariol/founder-skill\n\nIt's free. In Claude Code:\n/plugin marketplace add Jakeschincariol/founder-skill\n/plugin install founder-skill@founder-skill\n\nStart with the consumer panel and describe your idea and who it's for.\n\nMore free ones here: https://humzabuilds.github.io",
+  "body": "Here you go 👇\n\nhttps://github.com/Jakeschincariol/founder-skill\n\nIt's free. In Claude Code:\n/plugin marketplace add Jakeschincariol/founder-skill\n/plugin install founder-skill@founder-skill\n\nStart with the consumer panel and describe your idea and who it's for.",
   "download": ""
  },
  "earshot": {
   "name": "Earshot sound tool",
-  "body": "Here you go 👇\n\nhttps://github.com/Leonxlnx/earshot\n\nIt's free and open source, by Leon Lin. Paste the link into Claude Code and ask it to install Earshot and add sound to your edit.\n\nMore free ones here: https://humzabuilds.github.io",
+  "body": "Here you go 👇\n\nhttps://github.com/Leonxlnx/earshot\n\nIt's free and open source, by Leon Lin. Paste the link into Claude Code and ask it to install Earshot and add sound to your edit.",
   "download": ""
  },
  "opuscar": {
   "name": "Lemo Opuscar film styles",
-  "body": "Here you go 👇\n\nhttps://github.com/lemomo-ai/lemo-opuscar\n\nIt's free. Paste the link into Claude Code, ask it to install the styles, then pick one and tell it what your video is about.\n\nMore free ones here: https://humzabuilds.github.io",
+  "body": "Here you go 👇\n\nhttps://github.com/lemomo-ai/lemo-opuscar\n\nIt's free. Paste the link into Claude Code, ask it to install the styles, then pick one and tell it what your video is about.",
   "download": ""
  },
  "pentagi": {
   "name": "PentAGI security tester",
-  "body": "Here you go 👇\n\nhttps://github.com/vxcontrol/pentagi\n\nIt's free and open source (MIT). It runs in Docker on your own machine. Only point it at apps and sites you own.\n\nMore free ones here: https://humzabuilds.github.io",
+  "body": "Here you go 👇\n\nhttps://github.com/vxcontrol/pentagi\n\nIt's free and open source (MIT). It runs in Docker on your own machine. Only point it at apps and sites you own.",
   "download": ""
  },
  "ltx": {
   "name": "LTX 2.5 video model",
-  "body": "Here you go 👇\n\nhttps://huggingface.co/Lightricks/LTX-2.5\n\nCode and setup: https://github.com/Lightricks/LTX-2\n\nIt needs an NVIDIA graphics card or a rented cloud GPU. Check the community license before commercial use.\n\nMore free ones here: https://humzabuilds.github.io",
+  "body": "Here you go 👇\n\nhttps://huggingface.co/Lightricks/LTX-2.5\n\nCode and setup: https://github.com/Lightricks/LTX-2\n\nIt needs an NVIDIA graphics card or a rented cloud GPU. Check the community license before commercial use.",
   "download": ""
  },
  "h1106-everything": {
   "name": "safe device hack check prompt",
-  "body": "Here you go 👇 Open Claude Code and paste:\n\nMy device is a [brand and exact model number]. Tell me what people have safely changed or unlocked on this exact model, what each change does, and the risk of breaking it. Do not connect to it or change anything yet.\n\nMore free ones here: https://humzabuilds.github.io",
+  "body": "Here you go 👇 Open Claude Code and paste:\n\nMy device is a [brand and exact model number]. Tell me what people have safely changed or unlocked on this exact model, what each change does, and the risk of breaking it. Do not connect to it or change anything yet.",
   "download": ""
  },
  "h1106-adobe": {
   "name": "free app swap prompt",
-  "body": "Here you go 👇 Open Claude Code and paste:\n\nHere is every app and subscription I pay for each month: [list with prices]. For each one, find a free or open source app that does the same job, show the link, and tell me exactly what I would lose by switching. Do not cancel or install anything.\n\nMore free ones here: https://humzabuilds.github.io",
+  "body": "Here you go 👇 Open Claude Code and paste:\n\nHere is every app and subscription I pay for each month: [list with prices]. For each one, find a free or open source app that does the same job, show the link, and tell me exactly what I would lose by switching. Do not cancel or install anything.",
   "download": ""
  },
  "h1106-scamads": {
   "name": "store scam check prompt",
-  "body": "Here you go 👇 Copy the store link, open Claude Code and paste:\n\nCheck this store before I buy: [link]. Tell me how old the domain is, what people say about it on Reddit, Trustpilot and the BBB, whether it has a real return policy, phone number and street address, and whether the exact product or its photos appear on other sites for less. Give me a verdict: buy, careful, or skip. Do not buy or enter anything.\n\nIf you already got scammed: ReportFraud.ftc.gov and call your card company.\n\nMore free ones here: https://humzabuilds.github.io",
+  "body": "Here you go 👇 Copy the store link, open Claude Code and paste:\n\nCheck this store before I buy: [link]. Tell me how old the domain is, what people say about it on Reddit, Trustpilot and the BBB, whether it has a real return policy, phone number and street address, and whether the exact product or its photos appear on other sites for less. Give me a verdict: buy, careful, or skip. Do not buy or enter anything.\n\nIf you already got scammed: ReportFraud.ftc.gov and call your card company.",
   "download": ""
  },
  "h1106-oldtv": {
   "name": "old Android TV detox prompt",
-  "body": "Here you go 👇 Free prompt by Ansub Khan: https://github.com/Ansub/tv-detox\n\nYou need an Android TV or Google TV, Claude Code, and your computer on the same Wi-Fi. On the TV: Settings, About, click Build 7 times, then turn on debugging in Developer options. Nothing gets deleted and every change can be undone.\n\nMore free ones here: https://humzabuilds.github.io",
-  "download": ""
- },
- "h1107-job": {
-  "name": "job interview practice",
-  "body": "Here's the prompt 👇 Paste it into Claude:\n\nHere is a job post: [paste] and my resume: [paste]. 1) List what an automated screener would check first and what it cannot find on my resume. Only suggest changes that are true. 2) Interview me for this role one question at a time, the way this company would. After each answer, grade it 1 to 10 and show a stronger version in my own words. 3) Search for what candidates say they were asked at this company and add those questions.\n\nMore free ones here: https://humzabuilds.github.io",
-  "download": ""
- },
- "h1107-home": {
-  "name": "tablet home screen",
-  "body": "Here's the prompt 👇 Paste it into Claude Code:\n\nBuild me a home screen for my old iPad. Show today's calendar, the weather, and our family to-do list, in big text I can read from across the room. Serve it on my Wi-Fi and give me the link to open on the iPad.\n\nThen on the iPad: open the link, Share > Add to Home Screen, and set Settings > Display & Brightness > Auto-Lock to Never.\n\nMore free ones here: https://humzabuilds.github.io",
-  "download": ""
- },
- "h1107-car": {
-  "name": "car deal check",
-  "body": "Here's the prompt 👇 Paste it into Claude with a photo of your deal sheet:\n\nHere is my car deal sheet. List every fee, add-on and product with its price, mark which are optional and which are required by law in my state ([state]), work out the total I will pay over the whole loan at this rate and term, and tell me what a typical bank or credit union rate would change. Plain English, no advice to sign or not sign.\n\nMore free ones here: https://humzabuilds.github.io",
-  "download": ""
- },
- "h1107-setup": {
-  "name": "Claude Code first setup",
-  "body": "Here's the prompt 👇 Paste it into Claude Code:\n\nSet up a CLAUDE.md, a context folder, a memory.md and a skills folder for me. Interview me first, one question at a time.\n\nMore free ones here: https://humzabuilds.github.io",
+  "body": "Here you go 👇 Free prompt by Ansub Khan: https://github.com/Ansub/tv-detox\n\nYou need an Android TV or Google TV, Claude Code, and your computer on the same Wi-Fi. On the TV: Settings, About, click Build 7 times, then turn on debugging in Developer options. Nothing gets deleted and every change can be undone.",
   "download": ""
  },
  "h1107-listen": {
   "name": "iPhone listening",
-  "body": "Here's the prompt 👇 Screenshot your Siri page and your Privacy & Security page, give them to Claude, and paste:\n\nWhich of these settings let my iPhone listen to me or share what I say? Go line by line: what each one does, and whether I should turn it off. Keep anything I need for calls and texts.\n\nThen turn on Settings > Privacy & Security > App Privacy Report. In a week, screenshot it and ask Claude: which apps used my microphone, and when?\n\nMore free ones here: https://humzabuilds.github.io",
+  "body": "Here's the question 👇\n\nIn Settings, Privacy & Security, scroll all the way down and turn on App Privacy Report. Give it a few days. Then open it, screenshot the list of apps that touched your mic, camera and location, and give the screenshots to Claude with this:\n\nWhich apps had no reason to be there? Go app by app and tell me exactly what to switch off.",
   "download": ""
  },
- "h1107-free": {
-  "name": "Claude Code for free",
-  "body": "Here's the setup 👇\n1. Install Ollama from ollama.com\n2. Pull one of the free coding models it lists (pick one your computer's memory can run)\n3. Start Claude Code pointed at Ollama instead of the paid model, using the command on ollama.com's Claude Code page\n\nThe free model is weaker than the real Claude, so use it for small, boring jobs.\n\nMore free ones here: https://humzabuilds.github.io",
+ "h1109b-1": {
+  "name": "five free tools for Claude Code",
+  "body": "Here are all five 👇\n\n1. Superpowers, plans before it builds and has agents check the work: https://github.com/obra/superpowers\n   Install in Claude Code: /plugin install superpowers@claude-plugins-official\n2. Context7, the latest docs for whatever you're building: https://github.com/upstash/context7\n   Setup: npx ctx7 setup --claude\n3. Stripe's official plugin, payments set up the way Stripe recommends: https://github.com/stripe/ai\n   Install: claude plugin install stripe@claude-plugins-official\n4. MarkItDown from Microsoft, turns PDFs and spreadsheets into text Claude can read: https://github.com/microsoft/markitdown\n5. ccusage, shows what your daily tokens would cost: https://github.com/ccusage/ccusage\n   Run: npx ccusage@latest\n\nMore free ones here: https://humzabuilds.github.io/",
   "download": ""
  },
- "h1107-brain": {
-  "name": "AI assistant",
-  "body": "Here's the starter kit 👇 Drop the folder into your project and start Claude Code. It interviews you first, then fills in who you are, your rules and its memory.\n\nMore free ones here: https://humzabuilds.github.io",
+ "h1109b-3": {
+  "name": "n8n automations with Claude Code",
+  "body": "Here are both 👇\n\n1. n8n MCP, docs for 3,500+ nodes, and it can create, test and fix workflows in your n8n: https://github.com/czlonkowski/n8n-mcp\n   Follow the Claude Code setup in the README and add your n8n URL and API key.\n2. n8n skills, 14 skills that teach Claude Code to build n8n workflows properly: https://github.com/czlonkowski/n8n-skills\n\nThen tell Claude Code: build me an n8n workflow where every form signup goes into a Google Sheet and gets a welcome email. Test it before you activate it.\n\nMore free ones here: https://humzabuilds.github.io/",
+  "download": ""
+ },
+ "h1109-chase-beat": {
+  "name": "free open source Grok Bot alternative on Claude Code",
+  "body": "Here it is 👇\n\nOpenMausBot, the free open source chat app where every contact is an AI bot: https://github.com/milind-soni/OpenMausBot\n\nDownload it from the Releases page (Mac, Windows and Ubuntu). Make sure Claude Code or Codex is already signed in on that computer, then make your first bot and give it a job.\n\nMore free ones here: https://humzabuilds.github.io/",
+  "download": ""
+ },
+ "h1110-karpathy": {
+  "name": "Karpathy rules file for Claude Code",
+  "body": "Here it is 👇\n\nThe Karpathy skills file, four rules Claude Code reads every time: https://github.com/multica-ai/andrej-karpathy-skills\n\nCopy the CLAUDE.md from that page into your project. Or in Claude Code run:\n/plugin marketplace add forrestchang/andrej-karpathy-skills\n/plugin install andrej-karpathy-skills@karpathy-skills\n\nIt was built from Andrej Karpathy's post. He didn't write the file himself.\n\nMore free ones here: https://humzabuilds.github.io/",
+  "download": ""
+ },
+ "h1111e-clone": {
+  "name": "Replica, rebuild any app with Claude Code",
+  "body": "Here it is 👇\n\nReplica, eleven free skills that rebuild any app with Claude Code: https://github.com/Jakeschincariol/replica-skill\n\nIn Claude Code run:\n/plugin marketplace add Jakeschincariol/replica-skill\n/plugin install replica-skill@replica-skill\n\nStart with the recon command and point it at the app you want. It rebuilds what an app does, never its code, logo or content.\n\nMore free ones here: https://humzabuilds.github.io/",
+  "download": ""
+ },
+ "h1111e-design": {
+  "name": "three free design skills for Claude Code",
+  "body": "Here are all three 👇\n\n1. Impeccable, teaches Claude Code real design and catches the AI look: https://github.com/pbakaus/impeccable\n2. Emil Kowalski's skills for designers and engineers: https://github.com/emilkowalski/skills\n3. Taste skill, studies a website you like and learns its style: https://github.com/senlindesign/taste-skill\n\nThen add the browser tool so Claude checks its own work: https://github.com/microsoft/playwright-mcp\n\nFollow the install steps on each page, then describe the site you want.\n\nMore free ones here: https://humzabuilds.github.io/",
+  "download": ""
+ },
+ "h1111e-sheets": {
+  "name": "five sheets to ask Claude Sheets for first",
+  "body": "Here are the five to ask Claude Sheets for first 👇\n\n1. Lead tracker: every lead, where they came from, the next step and its date, with a status drop down.\n2. Cash flow: money in and out by week for the next 13 weeks, with a running balance.\n3. Content calendar: one row per post, with platform, hook, status and publish date.\n4. Hiring budget: each role, monthly cost and start month, with a yearly total.\n5. Client pipeline: every deal, its value, stage and close date, with a total per stage.\n\nPaste one line into Claude and ask for it as a sheet. Anthropic's page on it: https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors\n\nMore free ones here: https://humzabuilds.github.io/",
+  "download": ""
+ },
+ "hb1112g-game": {
+  "name": "the game skills pack and my one sentence",
+  "body": "Here it is 👇\n\nThe free pack of 79 game skills for Claude Code: https://github.com/gamedev-skills/awesome-gamedev-agent-skills\n\nIn your terminal run:\nnpx skills add gamedev-skills/awesome-gamedev-agent-skills\n\nThen open an empty folder in Claude Code and describe your game in one sentence. Mine was:\nMake a browser game where a paper plane dodges desk fans, with a start menu, three levels and sound.\n\nMore free ones here: https://humzabuilds.github.io/",
+  "download": ""
+ },
+ "hb1110c-club": {
+  "name": "my free community app",
+  "body": "Here it is 👇\n\nMy free community app, the whole thing: https://github.com/humzabuilds/community-app\n\nIt has a feed, a classroom, a calendar, and points and levels. Members sign in with a code sent to their email, so there are no passwords.\n\nTo run it, download it, open the folder in Claude Code and say this:\n\nRead the README, run this on my computer, then rename it to my community.\n\nIt's free to use and change.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1112p-browser": {
+  "name": "Agent Browser, the free tool that lets Claude Code use a browser",
+  "body": "Here it is 👇\n\nAgent Browser, free from Vercel: https://github.com/vercel-labs/agent-browser\n\nIn your terminal run:\nnpm install -g agent-browser\nagent-browser install\n\nThen add it to Claude Code:\nnpx skills add vercel-labs/agent-browser\n\nNow ask Claude Code to open a website and do a task on it.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1112p-clip": {
+  "name": "the free setup that lets Claude Code clip a long video",
+  "body": "Here it is 👇\n\nThree free tools do the work: yt-dlp (gets the video), Whisper (writes out every word) and ffmpeg (cuts the clips and adds captions).\n\nOn a Mac, in your terminal run:\nbrew install yt-dlp ffmpeg\npip install openai-whisper\n\nThen open an empty folder in Claude Code and say this:\n\nTranscribe this video with Whisper using word timestamps. Read the whole transcript and pick the three best moments, 20 to 60 seconds each. Cut each one with ffmpeg as a vertical 1080 by 1920 clip with the captions burned in, and tell me why you picked each one.\n\nOnly clip videos the creator allows.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1112p-chrome": {
+  "name": "Chrome team's free web skill for Claude Code",
+  "body": "Here's the link 👇\n\nhttps://github.com/GoogleChrome/modern-web-guidance-src\n\nThe one install command is near the top of the page. Heads up: it sends Google anonymous usage data until you switch that off, and the page shows how.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1113t-mods": {
+  "name": "Three Claude Code mods, the prompts",
+  "body": "Here are the three prompts 👇 Paste one at a time into Claude Code.\n\n1. Fix my prompt\n\"Build me a Claude Code mod that adds a Fix my prompt button next to the message box. When I click it, take what I typed, ask me up to two short questions if something important is missing, then rewrite it as a clear prompt with the goal, the context, what done looks like and any limits. Put the rewrite back in the box so I can read it before I send it. Never send it for me.\"\n\n2. Remember this\n\"Build me a Claude Code mod that adds a Remember this button. When I click it, take my last correction in this chat, turn it into one short rule, show it to me, and after I say yes add it to the CLAUDE.md file in this project so every new chat reads it. Skip it if the rule is already there.\"\n\n3. Explain the permission\n\"Build me a Claude Code mod that explains every permission request in plain English before I answer it. Say in one sentence what the command will do. Mark it green if it only reads, yellow if it changes files in this project, and red if it deletes things, touches anything outside this project or uses the internet. Never approve or deny for me.\"\n\nHeads up: a mod runs with the same access Claude Code has, so only build your own or install ones from people you trust.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1113t-reel": {
+  "name": "Animated reel from one sentence, the tool and the prompt",
+  "body": "Here's the tool 👇\n\nhttps://github.com/heygen-com/hyperframes\n\nIt's free. Make an empty folder, open Claude Code in it and paste this:\n\n\"Install HyperFrames from github.com/heygen-com/hyperframes, plus Node and FFmpeg if I don't have them. Then make me a 30 second vertical reel about [your topic]. Write the script, build every scene, add captions and render the video.\"\n\nDon't like a scene? Tell it what to change, the same way you'd tell an editor.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1113n-blender": {
+  "name": "94 Blender skills for Claude Code",
+  "body": "Here are all 94 skills 👇\n\nhttps://github.com/arjun988/blender-skills\n\nIt's free. You need Blender installed. Open Claude Code and paste this:\n\n\"Install the Blender skills from github.com/arjun988/blender-skills into this project and set up the Blender link it needs. Then build me a [describe your scene].\"\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1115w-town": {
+  "name": "Agent Town starter, see your AI agent work on one screen",
+  "body": "Here's the Agent Town prompt 👇\n\nOpen Claude Code in an empty folder and paste this:\n\n\"Build me a tiny Agent Town in this folder, so I can watch my AI agent work on one screen.\n\n1. Make one agent with one job: [describe the job, for example every morning read my notes folder and list the 3 things I should do first]. It runs claude -p with its job prompt. A small script around it writes one line to town/log.jsonl when the run starts (working) and one when it ends (done, or stuck if anything failed). Every line looks like this: {\"agent\":\"name\",\"time\":\"ISO time\",\"status\":\"working|done|stuck\",\"did\":\"one sentence\",\"needs\":[\"anything you need from me\"]}\n\n2. Schedule it to run every morning at 7:30. On a Mac use launchd, and show me the command to turn it off.\n\n3. Make town/index.html, one page with no build step: a cute little island with the agent's office, a small house and a character. The character sits at its desk while working, walks to the house when done, and shows a big red ! above its head, never hidden, when stuck. Under the town, show the last 10 log lines and a Quests box with every need that has not been answered yet.\n\n4. Serve it with a tiny local server on a free port, tell me the URL, and refresh every 30 seconds. Make sure the page never shows stale data. Then run the agent once now so I can watch it go from working to done.\n\n5. Tell me how to add a second agent later: one more building that reads the lines with its own agent name.\n\nKeep everything on my computer. Never send anything anywhere.\"\n\nStart with one agent. Add the next one only when the first is boring.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1116a-offer": {
+  "name": "Offer adviser agent, rebuild a weak offer from the free official checklists",
+  "body": "Here's the offer agent prompt 👇\n\nOpen Claude Code in an empty folder and paste this:\n\n\"Build me an offer adviser, so I can pressure-test an offer before I sell it.\n\n1. Make a folder called offer-adviser with one file, SKILL.md. Its job: act as a source-grounded business adviser, never as Alex Hormozi. Do not claim to be him or to speak for him.\n\n2. Before it answers anything, it reads the free official checklists on offers, pricing and guarantees at acquisition.com, and tells me which ones it read. If it cannot open one, it says so and does not make up what it said.\n\n3. Every line it gives me is labeled one of three things: HIS WORDS (a short quote it actually read, with the source), SOURCE PARAPHRASE (what the source teaches, in its own words), or ADVICE (its own suggestion for my case).\n\n4. It asks who the buyer is before it touches the offer. It rebuilds the guarantee in steps and says exactly what triggers it, what the refund or remedy is, and for how long.\n\n5. It never invents bonuses, testimonials, numbers, or fake scarcity like a countdown timer. If I ask for one, it refuses and tells me what real urgency I could use instead.\n\n6. It always ends with one small test I can run this week, with what to count and what result means keep going.\n\nThen test it on this: I walk dogs, $20 a walk, and my offer is 'I walk your dog'. Show me what it asks and what it changes.\"\n\nStart with one offer. Fix that one before you add another.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1113n-2-effects": {
+  "name": "17 video effects Claude Code builds in code",
+  "body": "Here are all 17 effects 👇\n\n1. Orbit: the camera spins 360 degrees around your screen recording and eases out\n2. Couch Wall: your clip plays on a TV on the wall of a cozy room\n3. UI World: your app's screens float around you in 3D space\n4. Frame Break: you step out past the edge of your own video frame\n5. Digital Zoom: a smooth punch in on the word that matters\n6. Phone Mockup: your recording plays inside a floating phone\n7. Checklist: your points tick on one by one while you talk\n8. Headline Wall: news headlines stack up behind your point\n9. Zoom Through: the camera flies through one clip into the next\n10. Chart Grow: bars grow from zero, numbers count up, the top one pops\n11. Fallback: a plain clean version for any shot an effect doesn't suit\n12. Green Screen: you, cut out, over any background\n13. Paper Cut: your scene turns into layered paper cutouts\n14. Doodle Boil: hand drawn doodles wiggle around you\n15. Vertigo: zoom out while the background stretches away and your face stays put\n16. Cover Story: you on the cover of a magazine\n17. Glass Type: your words on frosted glass in front of the video\n\nOpen Claude Code in a folder with your clip and paste this:\n\n\"Set up a Remotion project in this folder and build me a video effects pack, one reusable component per effect: Orbit, Couch Wall, UI World, Frame Break, Digital Zoom, Phone Mockup, Checklist, Headline Wall, Zoom Through, Chart Grow, Fallback, Green Screen, Paper Cut, Doodle Boil, Vertigo, Cover Story, Glass Type. Here is what each one does: Orbit, the camera spins 360 degrees around your screen recording and eases out; Couch Wall, your clip plays on a TV on the wall of a cozy room; UI World, your app's screens float around you in 3D space; Frame Break, you step out past the edge of your own video frame; Digital Zoom, a smooth punch in on the word that matters; Phone Mockup, your recording plays inside a floating phone; Checklist, your points tick on one by one while you talk; Headline Wall, news headlines stack up behind your point; Zoom Through, the camera flies through one clip into the next; Chart Grow, bars grow from zero, numbers count up, the top one pops; Fallback, a plain clean version for any shot an effect doesn't suit; Green Screen, you, cut out, over any background; Paper Cut, your scene turns into layered paper cutouts; Doodle Boil, hand drawn doodles wiggle around you; Vertigo, zoom out while the background stretches away and your face stays put; Cover Story, you on the cover of a magazine; Glass Type, your words on frosted glass in front of the video. Then render a 5 second demo of each on my clip so I can pick, and let me stack several on one shot. Keep everything on my computer.\"\n\nAfter that just name the effect and say where it goes.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1116a-2-trend": {
+  "name": "Trend spotter, find what is rising in your niche before it blows up",
+  "body": "Here's the tool and the prompt 👇\n\nThe tool is called last30days. It's free and open source: github.com/mvanhorn/last30days-skill\n\nOpen Claude Code and run these two lines, one at a time:\n\n/plugin marketplace add mvanhorn/last30days-skill\n/plugin install last30days\n\nThen paste this and swap in your own topic:\n\n\"/last30days [one topic from my niche]. Use Reddit, YouTube and Hacker News only. Then give me one short brief: the 3 things rising right now, why each one is rising, and one video I could make about each this week.\"\n\nIts YouTube search runs on yt-dlp, so install that too (brew install yt-dlp on a Mac). No keys or accounts. If it ever asks about X, browser cookies or a signup, say skip.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1116a-3-niche": {
+  "name": "Niche hook finder, a swipe file of the hooks already working in your niche",
+  "body": "Here's the tool and the prompt 👇\n\nThe tool is called yt-dlp. It's free and open source: github.com/yt-dlp/yt-dlp (on a Mac: brew install yt-dlp). No keys, no accounts, no logins.\n\nOpen Claude Code in an empty folder and paste this, with your own niche and three channels swapped in:\n\n\"My niche is [my niche]. Here are three YouTube channels in it: [channel 1], [channel 2], [channel 3].\n\n1. For each channel, use yt-dlp to list every video on its Shorts tab with the title and view count (flat playlist, public pages only, no login or cookies). Save the raw list to research/shorts.csv.\n\n2. For each channel, work out its normal views: the median view count across its Shorts. Then flag the outliers, every Short with at least 5 times that channel's median, and show how many times past normal each one went.\n\n3. Read the title of every outlier, and for the top 10 pull the captions with yt-dlp and read the first spoken line.\n\n4. Group those titles and first lines by the hook patterns that keep showing up. A hook can fit more than one pattern.\n\n5. Write hooks.md: each pattern, the real titles or lines that use it with their view counts and links, and one line I could use for my own videos. Only quote lines that are really in the data, and tell me if a channel had too few Shorts to judge.\"\n\nRun it again with new channels any time you plan a batch.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1116b-chat": {
+  "name": "Group chat for your Claude Code windows, so they never overwrite each other",
+  "body": "Here's the group chat setup 👇\n\nOpen Claude Code in your project and paste this once:\n\n\"Set this project up so several Claude Code windows can work in it at once without overwriting each other. Make a file called team-chat.md with a short header that explains it. Then add this rule to CLAUDE.md so every window follows it: Before you edit anything in this project, read the last 50 lines of team-chat.md. If another agent has claimed the file you need, pick other work. Otherwise add one line: CLAIM, your window name, the files you will touch. When you finish, add DONE with what changed. Use one line per post in this format: time (run date to get it), window name, CLAIM or DONE, the files, a few words on what. Each window uses the name I give it in its first message. A CLAIM with no DONE after 30 minutes is stale: ask me before taking that file. Show me the file and the rule when you're done.\"\n\nThen open a second window and give each one a name, like front and back. Before they touch a file they post a claim, the other one backs off, and when they finish they post what changed so the next one picks up right there.\n\nExample lines:\n12:04 front CLAIM src/login.tsx, fixing the login button\n12:19 front DONE src/login.tsx, button fixed and tested\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1116b-rival": {
+  "name": "Competitor research crew, find what your three biggest competitors missed",
+  "body": "Here's the workflow 👇\n\nOpen Claude Code in an empty folder and paste this:\n\n\"Build me a competitor research crew in this folder, as Claude Code subagents I can run with one sentence.\n\n1. PULL: one agent takes the three accounts I give it and collects their posts from the last 7 days from public pages only (YouTube and TikTok work well with yt-dlp; install it if missing). For each post: date, title or first line, views, likes, comments. Save it to research/posts.md. No logins, no cookies, no paid APIs. If a site blocks it, say so and skip it. If they run ads, also open their active ads on the public Meta Ad Library page (facebook.com/ads/library, no login needed to search) and note each ad's hook, offer and ask in research/ads.md.\n\n2. SCOUT: one agent searches the web for news and releases in my niche from the last 72 hours and lists the ones none of the three accounts has covered yet, each with its source link and date. Save it to research/gaps.md.\n\n3. TWO WRITERS: two agents each pitch 5 video ideas from posts.md, ads.md and gaps.md, working separately so they compete. Every idea gets a one line hook, why it should work (a real number from posts.md or a dated source from gaps.md), and what goes on screen.\n\n4. JUDGE: one agent re-checks every fact against its source, kills any idea that repeats something the three accounts already posted, and ranks the rest.\n\n5. Write one page, research/next.md: the top 3 ideas to make this week, with their hooks and sources.\n\nThen run it once on these three accounts: [account 1], [account 2], [account 3].\"\n\nAfter that, just say: run the competitor crew on [three accounts]. Run it before every batch you write.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1115w-shift": {
+  "name": "First AI agent, a job description, a schedule, a scoreboard and a manager",
+  "body": "Here's the prompt 👇\n\nOpen Claude Code in an empty folder and paste this:\n\n\"Set up my first AI agent in this folder, as plain folders and text files I can read and edit.\n\nFirst ask me one question: what is one job I do every day on this computer that I'd hand off? Then build it.\n\n1. JOB DESCRIPTION: write job.md. What this agent owns, what it never touches, and what done looks like, the way a job posting would say it.\n\n2. SCHEDULE: set it to start by itself once a day at a time I pick, using what my computer already has (launchd on a Mac, Task Scheduler on Windows) to run Claude Code headless with job.md as its instructions. Show me the schedule and how to turn it off.\n\n3. SCOREBOARD: after every run the agent adds one line to scoreboard.md: the date and time, what it did, and a number I care about.\n\n4. MANAGER: add a second scheduled run, every hour, that only reads scoreboard.md and job.md. If the agent missed a run or did something outside its job, it writes what went wrong at the top of manager-notes.md. It never does the work itself.\n\nThen run the agent once right now so I can see the first line on the scoreboard. Keep everything on my computer, and ask before anything that sends, posts, spends or deletes.\"\n\nStart with one small job. When the scoreboard shows it working for a few days, add the next agent the same way.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1118-os-1-orbit": {
+  "name": "Orbit dashboard, your business as a solar system",
+  "body": "Here's the Orbit prompt 👇\n\nOpen Claude Code in an empty folder and paste this:\n\n\"Build me a solar system dashboard in this folder, so I can watch my business and my AI agents on one screen.\n\n1. Make a folder called readings. Every agent I run writes one line to readings/log.jsonl each time it works: {\"agent\":\"name\",\"brand\":\"which brand\",\"time\":\"ISO time\",\"status\":\"working|done|stuck\",\"did\":\"one sentence\",\"needs\":[\"anything you need from me\"]}. Payments go in readings/money.jsonl: {\"time\":\"ISO time\",\"brand\":\"which brand\",\"amount\":0}. Add a few sample lines so I can see it move, and mark them as demo.\n\n2. Write a small Python server with no packages to install. It reads those two files and serves one page on a free local port. Tell me the URL.\n\n3. The page is one solar system, no build step. A glass core in the middle is my money goal for the month and it fills as payments come in. Each brand is a planet. Each agent is a ship orbiting its brand's planet: bright and fast when working, flickering amber when stuck, dim when idle. When a payment lands, a gold light flies from that planet into the core and the number ticks up. When an agent needs me, a white beacon drops on its planet.\n\n4. Add a question box. \"who's working\", \"who's stuck\" and \"what needs me\" answer straight from the files, with no AI call.\n\n5. If there is no reading yet, say \"no reading yet\". Never show a zero you did not read.\n\nKeep everything on my computer. Never send anything anywhere.\"\n\nStart with one brand and one agent. Add the next when the first one is boring.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1123v-bounty": {
+  "name": "Bug bounty kit, Claude Code hunts bugs inside official bounty programs",
+  "body": "Here's the kit 👇\n\nhttps://github.com/elementalsouls/Claude-BugHunter\n\nInstall it from inside Claude Code:\n\n/plugin marketplace add elementalsouls/Claude-BugHunter\n/plugin install claude-bughunter@elementalsouls\n\n(The install asks for a HackerOne username and token. Both are optional, leave them blank.)\n\nThen open Claude Code in an empty folder and paste this:\n\n\"I want to hunt bugs only inside an official bug bounty program. Before you test anything:\n\n1. SCOPE: ask me for the program page (HackerOne, Bugcrowd or the company's own bounty page). Read its rules and copy the in-scope targets, the out-of-scope targets and the banned test types into scope.md. If there is no public program, stop.\n\n2. GUARD: before every request, check the host against scope.md. If it is not listed as in scope, do not touch it. No denial of service, no social engineering, no other people's accounts or data, and respect the program's rate limits.\n\n3. MAP: map the in-scope app's pages and inputs and save them to map.md.\n\n4. CHECK: run the bug-hunting skills against map.md and list every suspect in suspects.md, with the exact request and why it might be real.\n\n5. PROVE: for each suspect, tell me how to confirm it by hand. Do not call anything a bug until I have reproduced it myself.\n\n6. REPORT: for each bug I confirm, draft the report in the program's format in reports/.\"\n\nAI finds the suspects. You're the one who proves them, and only on programs that invite you.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1123v-eyes": {
+  "name": "Give Claude Code eyes, it watches YouTube videos through Gemini's free tier",
+  "body": "Here's the kit 👇\n\nGet a free API key in Google AI Studio (aistudio.google.com). YouTube links in the Gemini API are a preview feature at no charge; the free tier allows up to 8 hours of YouTube video a day, public videos only, and Google may use free tier content to improve its products.\n\nThen open Claude Code in an empty folder and paste this:\n\n\"Build me a small tool in this folder that lets you watch YouTube videos through the Gemini API, so you can answer questions about what is on screen, not just what is said.\n\n1. SETUP: make a Python script called watch.py using Google's official google-genai package (install it if missing). It reads my key from the GEMINI_API_KEY environment variable. Never write the key into a file, and never print it. If the key is missing, tell me how to set it and stop.\n\n2. MODEL: before you write the code, read Google's video understanding page in the Gemini API docs and use the model and the exact request shape its YouTube example uses today. Pick a model that the pricing page lists as free of charge on the free tier.\n\n3. WATCH: watch.py takes a public YouTube link and a question. It sends both to Gemini and saves the answer to notes/<video id>.md, with timestamps (mm:ss) for everything it describes on screen.\n\n4. USE IT: from now on, when I paste a YouTube link, run watch.py on it with my question, read the notes, and answer me from them. Quote the timestamps.\n\n5. LIMITS: keep a running total in notes/usage.md of how many minutes of video we sent today. If a video would take us past 8 hours today, warn me before sending it. If Gemini says the video is private, unlisted or too long, tell me in plain words.\n\nThen test it once on a short public video I give you.\"\n\nGemini watches. Claude does the work with what it saw.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1128-finish": {
+  "name": "Make Claude finish the job: clean up your nevers and give it a finish line",
+  "body": "Here's the kit 👇\n\nStep 1: open Claude Code in your project and ask it to list every \"never\" in your CLAUDE.md, then rewrite the ones that need an exception, like \"ask before deleting files\" instead of \"never delete files\". Nothing changes until you say yes.\n\nStep 2: give it a finish line: before it ends a turn, every task is marked done, blocked, or handed off, and anything unblocked gets done instead of listed. It still stops for sends, deletes, spending and anything it can't undo.\n\nBoth prompts, word for word, are in the club.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1201-wrapped": {
+  "name": "Claude Code Wrapped: your year with Claude, built from your own chats",
+  "body": "Here's the skill 👇\n\nhttps://github.com/humzabuilds/claude-skills/releases/latest/download/claude-code-wrapped.zip\n\nUnzip it into ~/.claude/skills, open Claude Code and say: \"Make my Claude Code Wrapped.\"\n\nIt reads the chats still on your computer and builds a story you can share plus a private report. Everything runs on your computer and it only reads your history.\n\nThe full steps are in the club.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1203-clock": {
+  "name": "Cache Clock: see the timer behind your Claude limit",
+  "body": "Here's the clock 👇\n\nhttps://github.com/humzabuilds/claude-skills/releases/latest/download/cache-clock.zip\n\nUnzip it into ~/.claude/skills, open Claude Code and say: \"Install cache clock.\"\n\nGreen means your chat is still saved. Red means your next message re-reads the whole chat, so start a fresh one if it's huge. It only reads numbers Claude Code already has.\n\nThe full steps are in the club.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1204-plan": {
+  "name": "Floor plan to 3D: walk through a house you sketched",
+  "body": "Here are the prompts 👇\n\nTake a photo of any floor plan, even a rough sketch. Write the room names and sizes on it. Open Claude, attach the photo and paste this:\n\n\"Here's a photo of my floor plan. Turn it into a 3D house I can walk through, as one interactive page.\n- Match every room, wall, door and window in the photo, using the sizes I wrote.\n- Make it look like a real home render, not boxes: daylight through the windows with soft shadows, wood floors, painted walls, detailed furniture that fits each room's label, rugs, plants, lamps and art on the walls, grass and sky outside.\n- Two views: Walk (start me at the front door; WASD or arrow keys to move, drag to look, a joystick on phone) and Overview (a dollhouse view with the roof off; click any room to drop into it).\n- Show the room name and size as I walk, and a small map of the plan.\n- If anything in my drawing is unclear, tell me what you assumed.\"\n\nIt opens right in the chat. Hit Overview to take the roof off.\n\nThen screenshot any room, open ChatGPT, attach it and paste this:\n\n\"make this a photorealistic render\"\n\nThe full steps are in the club.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1205-builds": {
+  "name": "Stop using Claude Code just for code: 5 builds, every prompt",
+  "body": "Here are all 5 👇\n\n1. Floor plan to a 3D house: https://humzabuilds.pages.dev/k/hb1204-plan\n2. Clean the ads off your smart TV: https://humzabuilds.pages.dev/k/h1106-oldtv\n3. A full game from one sentence: https://humzabuilds.pages.dev/k/hb1112g-game\n4. Your own Claude Code Wrapped: https://humzabuilds.pages.dev/k/hb1201-wrapped\n5. Group chat for your Claude windows: https://humzabuilds.pages.dev/k/hb1116b-chat\n\nEach page has the exact prompt, word for word. Follow its steps, paste the prompt and say yes.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1207-office": {
+  "name": "Corner office: give Claude its own office for one job",
+  "body": "Here's the skill 👇\n\nhttps://humzabuilds.pages.dev/k/office\n\nThe page has the download, the steps and the exact line to type. Start with one job you repeat every week.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1208-headshot": {
+  "name": "5 photo codes for ChatGPT (selfie to headshot)",
+  "body": "Here are the codes 👇\n\nhttps://humzabuilds.pages.dev/k/headshot\n\nPaste the setup message into ChatGPT once, then upload a selfie and type a code. Start with /linkedin headshot.\n\nMore free ones here: https://humzabuilds.pages.dev",
   "download": ""
  }
 }
