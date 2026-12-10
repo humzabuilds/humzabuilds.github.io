@@ -1,4 +1,9 @@
 {
+ "hb1209-design": {
+  "name": "5 free design plugins for Claude",
+  "body": "Here are the 5 plugins 👇\n\nhttps://humzabuilds.pages.dev/k/hb1209-design\n\nAdd one at a time and ask Claude to rebuild the same page, so you see what each one changes.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
  "breakdown": {
   "name": "breakdown",
   "body": "Setup takes about a minute: in Claude, open Customize, then Skills, click +, then Create skill, then Upload a skill, and pick the zip as it is. (Skills need code execution on, under Settings, then Capabilities.) Using Claude Code? Unzip it into ~/.claude/skills instead.",
@@ -362,6 +367,11 @@
  "hb1208-headshot": {
   "name": "5 photo codes for ChatGPT (selfie to headshot)",
   "body": "Here are the codes 👇\n\nhttps://humzabuilds.pages.dev/k/headshot\n\nPaste the setup message into ChatGPT once, then upload a selfie and type a code. Start with /linkedin headshot.\n\nMore free ones here: https://humzabuilds.pages.dev",
+  "download": ""
+ },
+ "hb1210-playbook": {
+  "name": "The delegation loop playbook",
+  "body": "Here's the playbook, free 👇\n\nhttps://humzabuilds.pages.dev/k/hb1210-playbook\n\nStart with one task you repeat every week. The two prompts and the whole loop are on the page.\n\nMore free ones here: https://humzabuilds.pages.dev",
   "download": ""
  }
 }
